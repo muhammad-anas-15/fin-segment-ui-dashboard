@@ -1,16 +1,49 @@
-# React + Vite
+# Fin Segment UI Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern **customer segmentation UI dashboard** designed for digital banking platforms.
+This interface presents different **prospective customer segments** in a clean and visually appealing layout.
 
-Currently, two official plugins are available:
+## ✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+* Clean and modern UI design
+* Customer segmentation cards
+* Responsive layout
+* Simple and minimal dashboard section
 
-## React Compiler
+## 🖼️ Preview
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+![Dashboard Screenshot](src/assets/dashboard.png)
 
-## Expanding the ESLint configuration
+## 🛠️ Built With
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* HTML
+* CSS (Tailwind)
+* JavaScript
+* React
+
+## 📂 Project Structure
+
+```
+fin-segment-ui-dashboard
+│
+├── src
+├── index.css
+├── App.jsx
+├── index.html
+├── main.jsx
+└── README.md
+```
+
+## 🚀 How to Run
+
+1. Clone the repository
+
+```
+git clone https://github.com/muhammad-anas-15/fin-segment-ui-dashboard.git
+```
+
+2. Open `index.html` in your browser.
+
+---
+
+⭐ If you like this project, feel free to star the repository.
